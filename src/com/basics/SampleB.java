@@ -25,5 +25,6 @@ public class SampleB extends SampleA{
         System.out.println("b: "+sb.b);
         sb.addOfTwoNumber(10,20);
         System.out.println("a: "+sb.a);
+        System.out.println("new line");
     }
 }
